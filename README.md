@@ -1,2 +1,2 @@
 # WebProjectMusicalStudio
-https://www.figma.com/design/QryKkEqeoYx8DI3V2FImc2/Harmony?node-id=0-1&t=jTGHUhza7CPFzR4N-1
+https://www.figma.com/proto/BLYEQbkZMHR4oaTbWLq69G/Untitled?node-id=2-2&p=f&t=ydmm1PWpcMTdgbAi-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A2
